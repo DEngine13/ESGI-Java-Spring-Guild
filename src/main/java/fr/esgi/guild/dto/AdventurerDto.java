@@ -1,8 +1,10 @@
 package fr.esgi.guild.dto;
 
 import fr.esgi.guild.model.Adventurer;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Positive;
 
-public record AdventurerDto(Long id, String name, String gender, String race, int age, String job, int rank) {
+public record AdventurerDto(Long id, @NotBlank String name, @NotBlank String gender, @NotBlank String race, @Positive int age, @NotBlank String job, @Positive int rank) {
 
     // Du DTO vers l'Entité (le client envoie des données)
     public Adventurer adventurerDtoToAdventurer(Long id) {
