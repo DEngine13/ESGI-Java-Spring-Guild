@@ -53,6 +53,7 @@ public class AdventurerController {
         adventurerService.delete(id);
     }
 
+
     // PUT "/api/adventurers/5"
     @PutMapping("/{id}")
     public AdventurerDto edit(@PathVariable Long id, @Valid @RequestBody AdventurerDto adventurerDto) {
